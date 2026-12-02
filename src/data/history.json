@@ -9712,10 +9712,62 @@
         "dry_run": false,
         "reason": "Best candidate did not pass the publish gate"
       }
+    },
+    {
+      "created_at": "2026-12-02T21:52:36.076161+00:00",
+      "topic": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+      "audience": "developers",
+      "voice": "startup founder",
+      "post_type": "one-chart explanation",
+      "image_style": "realistic future scene",
+      "cta_type": "profile_visit",
+      "text": "Ever wonder why your custom search agent finds the right website, yet still fails to answer the user's question? Picture an AI travel agent tasked with booking a complex itinerary. It successfully lands on airline and hotel sites, but completely misses the hidden cancellation policy tucked inside a dropdown menu. This happens because current agentic search mixes up two distinct skills: finding the source URL and actually extracting the right multimodal evidence. To fix this diagnostic blind spot, researchers built **InSite-Bench**, a new benchmark featuring 802 tasks across 145 real-world websites. It isolates evidence acquisition by giving the agent a starting URL and a strict source boundary. This framework solves the \"black box\" evaluation problem. Instead of guessing why an end-to-end run failed, developers can test if their agent struggles specifically with navigating DOM structures, reading images, or parsing tables. For instance, you can test if your agent successfully extracts...",
+      "image_path": null,
+      "scores": {
+        "text_quality": 73.97134486071086,
+        "hook_strength": 53.0,
+        "clarity": 91.5,
+        "utility": 65.0,
+        "novelty": 90.00960614793468,
+        "audience_match": 52,
+        "cta_strength": 100.0,
+        "real_world_context_score": 65,
+        "example_score": 52,
+        "limitation_score": 51,
+        "challenge_score": 68,
+        "simple_language_score": 97.5,
+        "technical_accuracy": 96,
+        "practical_usefulness": 60.9,
+        "educational_value": 68.27799999999999,
+        "profile_visit_probability": 73.46211335254563,
+        "follow_probability": 77.30987223823247,
+        "save_probability": 80.4528818443804,
+        "share_probability": 75.57836215177714,
+        "comment_probability": 57.599999999999994,
+        "follower_score": 74.7458207012488,
+        "image_quality_score": 100.0,
+        "brightness": 1.0,
+        "contrast": 1.0,
+        "texture": 1.0,
+        "is_black": 0.0,
+        "is_blank": 0.0,
+        "reason": "text-only post",
+        "passed": 1.0,
+        "image_alignment_score": 100.0,
+        "clip": 100.0,
+        "final_score": 79.68223097022094,
+        "repetition_similarity": 9.99039385206532,
+        "publish_ready": 0.0
+      },
+      "final_score": 79.68223097022094,
+      "publish_result": {
+        "published": false,
+        "dry_run": false,
+        "reason": "Best candidate did not pass the publish gate"
+      }
     }
   ],
   "topics": [
-    "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
     "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
     "Microsoft AI watermarks in Paint and Photos are linked to user IDs, researcher finds",
     "Lawsuits against AI companies surge over chatbot harm allegations",
@@ -9814,7 +9866,8 @@
     "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
     "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
     "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
-    "Show HN: TERMy – A fast terminal assistant that does not use LLMs"
+    "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
+    "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents"
   ],
   "signatures": [
     "67622d37a2e15b6aaf4d0aa13bcf1d70ebc962ad2b67a6a7d0fcdecf999bd0fb",
@@ -9999,27 +10052,28 @@
     "7e11df134fc663bc8575856a9caebb5336cca8705f2bbb8ac8b951af80734639",
     "2abaf7c431725e68845d9f6b92c3e6202858b2524edb6d8c76a4e373fd8c398e",
     "fd742aefe5ceeb8146c463184271c598b353ed6fd2849b2589371f272a64a219",
-    "e310707b38ee98c5a540c689be034bbfd7c0325dd0c4c6b773d7c7e7ffd2024e"
+    "e310707b38ee98c5a540c689be034bbfd7c0325dd0c4c6b773d7c7e7ffd2024e",
+    "e9f5125d7ad90ba4666c4ac0c22b209630fbcef47b8048ddd090ba122f1b67a6"
   ],
   "cta_history": [
-    "opinion",
     "discussion",
     "profile_visit",
     "resource",
-    "discussion"
+    "discussion",
+    "profile_visit"
   ],
   "voice_history": [
-    "ai founder",
     "cto",
     "ceo",
     "research analyst",
-    "cto"
+    "cto",
+    "startup founder"
   ],
   "image_styles": [
-    "technical diagram",
     "data visualization",
     "before after comparison",
     "product visualization",
-    "data visualization"
+    "data visualization",
+    "realistic future scene"
   ]
 }
