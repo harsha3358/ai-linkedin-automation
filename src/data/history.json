@@ -9765,10 +9765,62 @@
         "dry_run": false,
         "reason": "Best candidate did not pass the publish gate"
       }
+    },
+    {
+      "created_at": "2026-12-04T01:21:19.102995+00:00",
+      "topic": "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
+      "audience": "ctos",
+      "voice": "industry insider",
+      "post_type": "lesson from failure",
+      "image_style": "technical diagram",
+      "cta_type": "resource",
+      "text": "Ever wonder why your team's \"smart\" CLI tool takes four seconds just to suggest an `ls` command? Your senior engineer runs a shell helper that pings an external LLM API to parse a simple log file, stalling deployment pipelines. Modern terminal assistants often rely on heavy transformer models running in the cloud. They suffer from high latency and token costs for basic string manipulation. Deterministic parsing uses regex, finite state machines, and local embedding lookups instead of probabilistic generation. This cuts execution time from seconds to milliseconds. TERMy bypasses neural networks entirely, using lightweight pattern matching to translate natural language straight into executable shell scripts locally. Instead of `curl api.openai.com/v1/chat`, it uses local AST mapping. Tradeoff: It fails entirely on novel, highly complex multi-step commands outside its static rule base. Challenge: Write a local Python script using `argparse` that converts plain English to `git` commands without importing `langchain`. I share...",
+      "image_path": null,
+      "scores": {
+        "text_quality": 64.71818181818182,
+        "hook_strength": 38.0,
+        "clarity": 93.0,
+        "utility": 55.0,
+        "novelty": 87.27272727272728,
+        "audience_match": 20,
+        "cta_strength": 100.0,
+        "real_world_context_score": 50,
+        "example_score": 68,
+        "limitation_score": 33,
+        "challenge_score": 36,
+        "simple_language_score": 94.68831168831169,
+        "technical_accuracy": 84,
+        "practical_usefulness": 49.25000000000001,
+        "educational_value": 58.98506493506495,
+        "profile_visit_probability": 62.300000000000004,
+        "follow_probability": 69.23954545454546,
+        "save_probability": 76.08181818181818,
+        "share_probability": 68.99545454545455,
+        "comment_probability": 35.8,
+        "follower_score": 65.49254545454546,
+        "image_quality_score": 100.0,
+        "brightness": 1.0,
+        "contrast": 1.0,
+        "texture": 1.0,
+        "is_black": 0.0,
+        "is_blank": 0.0,
+        "reason": "text-only post",
+        "passed": 1.0,
+        "image_alignment_score": 100.0,
+        "clip": 100.0,
+        "final_score": 72.87473506493508,
+        "repetition_similarity": 12.727272727272727,
+        "publish_ready": 0.0
+      },
+      "final_score": 72.87473506493508,
+      "publish_result": {
+        "published": false,
+        "dry_run": false,
+        "reason": "Best candidate did not pass the publish gate"
+      }
     }
   ],
   "topics": [
-    "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
     "Microsoft AI watermarks in Paint and Photos are linked to user IDs, researcher finds",
     "Lawsuits against AI companies surge over chatbot harm allegations",
     "CritICL: Inference-Time Weak-to-Strong Generalization from Small Language Model Failure Modes",
@@ -9867,7 +9919,8 @@
     "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
     "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
     "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
-    "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents"
+    "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+    "Show HN: TERMy – A fast terminal assistant that does not use LLMs"
   ],
   "signatures": [
     "67622d37a2e15b6aaf4d0aa13bcf1d70ebc962ad2b67a6a7d0fcdecf999bd0fb",
@@ -10053,27 +10106,28 @@
     "2abaf7c431725e68845d9f6b92c3e6202858b2524edb6d8c76a4e373fd8c398e",
     "fd742aefe5ceeb8146c463184271c598b353ed6fd2849b2589371f272a64a219",
     "e310707b38ee98c5a540c689be034bbfd7c0325dd0c4c6b773d7c7e7ffd2024e",
-    "e9f5125d7ad90ba4666c4ac0c22b209630fbcef47b8048ddd090ba122f1b67a6"
+    "e9f5125d7ad90ba4666c4ac0c22b209630fbcef47b8048ddd090ba122f1b67a6",
+    "d9f4083e1e48afa3494b9ead8dd25a479ec9c3ae1b1b24f04f8b65fb77e4800b"
   ],
   "cta_history": [
-    "discussion",
     "profile_visit",
     "resource",
     "discussion",
-    "profile_visit"
+    "profile_visit",
+    "resource"
   ],
   "voice_history": [
-    "cto",
     "ceo",
     "research analyst",
     "cto",
-    "startup founder"
+    "startup founder",
+    "industry insider"
   ],
   "image_styles": [
-    "data visualization",
     "before after comparison",
     "product visualization",
     "data visualization",
-    "realistic future scene"
+    "realistic future scene",
+    "technical diagram"
   ]
 }
