@@ -9977,10 +9977,62 @@
         "dry_run": false,
         "reason": "Best candidate did not pass the publish gate"
       }
+    },
+    {
+      "created_at": "2026-12-08T11:07:41.671419+00:00",
+      "topic": "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
+      "audience": "ctos",
+      "voice": "cto",
+      "post_type": "future prediction",
+      "image_style": "technical diagram",
+      "cta_type": "discussion",
+      "text": "By 2026, compiling raw code without unit tests will be considered professional negligence. The same rule is coming for LLMs. Your team just shipped a customer support bot powered by GPT-4. Yesterday, it was helpful. Today, an upstream model update made it hallucinate refund policies, and your logs look fine because traditional software monitoring only tracks 500 errors, not factual accuracy. This is why evaluation frameworks like UpTrain (YC W23) matter. UpTrain is an open-source tool that programmatically tests LLM responses for quality, toxicity, and hallucinations using pre-built evaluation metrics. It solves the \"black box\" problem by treating prompts like code inputs and running automated assertions on the outputs before they reach production. For example, you can write an evaluation script that checks if your bot's response is grounded strictly in your retrieved PDF documents using a scoring function. The limitation? Automated LLM-as-a-judge evaluators add latency to your pipeline and...",
+      "image_path": null,
+      "scores": {
+        "text_quality": 64.41291666666667,
+        "hook_strength": 20.0,
+        "clarity": 90.5,
+        "utility": 75.0,
+        "novelty": 88.02083333333334,
+        "audience_match": 20,
+        "cta_strength": 100.0,
+        "real_world_context_score": 20.0,
+        "example_score": 36,
+        "limitation_score": 51,
+        "challenge_score": 68,
+        "simple_language_score": 94.81132075471697,
+        "technical_accuracy": 100.0,
+        "practical_usefulness": 48.45,
+        "educational_value": 56.128905660377356,
+        "profile_visit_probability": 62.46458333333334,
+        "follow_probability": 74.46322916666668,
+        "save_probability": 83.55625,
+        "share_probability": 61.43229166666667,
+        "comment_probability": 20.0,
+        "follower_score": 65.88120833333335,
+        "image_quality_score": 100.0,
+        "brightness": 1.0,
+        "contrast": 1.0,
+        "texture": 1.0,
+        "is_black": 0.0,
+        "is_blank": 0.0,
+        "reason": "text-only post",
+        "passed": 1.0,
+        "image_alignment_score": 100.0,
+        "clip": 100.0,
+        "final_score": 72.36215713836478,
+        "repetition_similarity": 11.979166666666668,
+        "publish_ready": 0.0
+      },
+      "final_score": 72.36215713836478,
+      "publish_result": {
+        "published": false,
+        "dry_run": false,
+        "reason": "Best candidate did not pass the publish gate"
+      }
     }
   ],
   "topics": [
-    "CritICL: Inference-Time Weak-to-Strong Generalization from Small Language Model Failure Modes",
     "CritICL: Inference-Time Weak-to-Strong Generalization from Small Language Model Failure Modes",
     "FPIs turn buyers for second straight month, invest Rs 30,919 cr in August",
     "Context-Aware Interleaved Batching for WhisperX",
@@ -10078,6 +10130,7 @@
     "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
     "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
     "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
+    "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
     "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
     "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality"
   ],
@@ -10269,27 +10322,28 @@
     "d9f4083e1e48afa3494b9ead8dd25a479ec9c3ae1b1b24f04f8b65fb77e4800b",
     "cfcd5e01ada62a6ce0a4dfdf14ccc5f2bc18d9e24d50bf7092d6f72b5868c54d",
     "5b7d334ce4b1052c830e52bf2a0a096291bc39ae78cfe5fd30ae133b5251e86c",
-    "70e457bd605cc0609fd65fc31d0a13150d2572806f202313e5c1ebc2de3e52c8"
+    "70e457bd605cc0609fd65fc31d0a13150d2572806f202313e5c1ebc2de3e52c8",
+    "d705b085f8000a229e3b10a5e11d89d6a3088f039f73bbe39cd9bc2f19cdc043"
   ],
   "cta_history": [
-    "profile_visit",
     "resource",
     "discussion",
     "opinion",
-    "resource"
+    "resource",
+    "discussion"
   ],
   "voice_history": [
-    "startup founder",
     "industry insider",
     "ceo",
     "principal engineer",
-    "startup founder"
+    "startup founder",
+    "cto"
   ],
   "image_styles": [
-    "realistic future scene",
     "technical diagram",
     "data visualization",
     "magazine style",
-    "product visualization"
+    "product visualization",
+    "technical diagram"
   ]
 }
