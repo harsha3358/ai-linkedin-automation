@@ -10030,10 +10030,62 @@
         "dry_run": false,
         "reason": "Best candidate did not pass the publish gate"
       }
+    },
+    {
+      "created_at": "2026-12-09T11:51:08.219161+00:00",
+      "topic": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+      "audience": "ai engineers",
+      "voice": "ceo",
+      "post_type": "one-chart explanation",
+      "image_style": "data visualization",
+      "cta_type": "profile_visit",
+      "text": "Eighty-three percent of users abandon voice bots after a single interruption because the system locks up while generating audio. Imagine trying to talk to a customer service agent who cannot hear a word you say while reading out a long confirmation number. This happens because most voice agents use half-duplex pipelines. They process speech sequentially: listen, think, then speak. AmphionLive fixes this by decoupling the system into a fast, always-on spoken frontend and an asynchronous backend LLM agent. This full-duplex architecture lets users interrupt, steer tasks, or inject typed code mid-stream without crashing the conversation loop. For example, you can tell the agent to list server metrics, and shout \"Stop!\" or paste a debug log while it is actively speaking to you. The main limitation is that managing asynchronous audio streams alongside LLM token generation introduces high concurrency overhead and potential race conditions in state management. Clone the AmphionLive repository...",
+      "image_path": null,
+      "scores": {
+        "text_quality": 71.07521178637201,
+        "hook_strength": 35.0,
+        "clarity": 89.0,
+        "utility": 65.0,
+        "novelty": 87.10865561694291,
+        "audience_match": 68,
+        "cta_strength": 100.0,
+        "real_world_context_score": 50,
+        "example_score": 84,
+        "limitation_score": 33,
+        "challenge_score": 52,
+        "simple_language_score": 97.5,
+        "technical_accuracy": 100.0,
+        "practical_usefulness": 57.650000000000006,
+        "educational_value": 65.578,
+        "profile_visit_probability": 72.10390423572744,
+        "follow_probability": 76.11848802946594,
+        "save_probability": 78.83259668508288,
+        "share_probability": 66.73802946593001,
+        "comment_probability": 48.2,
+        "follower_score": 71.45874622467772,
+        "image_quality_score": 100.0,
+        "brightness": 1.0,
+        "contrast": 1.0,
+        "texture": 1.0,
+        "is_black": 0.0,
+        "is_blank": 0.0,
+        "reason": "text-only post",
+        "passed": 1.0,
+        "image_alignment_score": 100.0,
+        "clip": 100.0,
+        "final_score": 77.76824449355433,
+        "repetition_similarity": 12.89134438305709,
+        "publish_ready": 0.0
+      },
+      "final_score": 77.76824449355433,
+      "publish_result": {
+        "published": false,
+        "dry_run": false,
+        "reason": "Best candidate did not pass the publish gate"
+      }
     }
   ],
   "topics": [
-    "CritICL: Inference-Time Weak-to-Strong Generalization from Small Language Model Failure Modes",
     "FPIs turn buyers for second straight month, invest Rs 30,919 cr in August",
     "Context-Aware Interleaved Batching for WhisperX",
     "Efficient SWE Agent Benchmarking via Trajectory-Aware Evaluation",
@@ -10132,7 +10184,8 @@
     "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
     "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
     "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
-    "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality"
+    "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
+    "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent"
   ],
   "signatures": [
     "67622d37a2e15b6aaf4d0aa13bcf1d70ebc962ad2b67a6a7d0fcdecf999bd0fb",
@@ -10323,27 +10376,28 @@
     "cfcd5e01ada62a6ce0a4dfdf14ccc5f2bc18d9e24d50bf7092d6f72b5868c54d",
     "5b7d334ce4b1052c830e52bf2a0a096291bc39ae78cfe5fd30ae133b5251e86c",
     "70e457bd605cc0609fd65fc31d0a13150d2572806f202313e5c1ebc2de3e52c8",
-    "d705b085f8000a229e3b10a5e11d89d6a3088f039f73bbe39cd9bc2f19cdc043"
+    "d705b085f8000a229e3b10a5e11d89d6a3088f039f73bbe39cd9bc2f19cdc043",
+    "8eadfbd36c564f85f2d589e72a9ae43cba970b30817419d7e5dd151b713f5262"
   ],
   "cta_history": [
-    "resource",
     "discussion",
     "opinion",
     "resource",
-    "discussion"
+    "discussion",
+    "profile_visit"
   ],
   "voice_history": [
-    "industry insider",
     "ceo",
     "principal engineer",
     "startup founder",
-    "cto"
+    "cto",
+    "ceo"
   ],
   "image_styles": [
-    "technical diagram",
     "data visualization",
     "magazine style",
     "product visualization",
-    "technical diagram"
+    "technical diagram",
+    "data visualization"
   ]
 }
