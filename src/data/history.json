@@ -10083,10 +10083,62 @@
         "dry_run": false,
         "reason": "Best candidate did not pass the publish gate"
       }
+    },
+    {
+      "created_at": "2026-12-10T14:44:36.636256+00:00",
+      "topic": "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
+      "audience": "ctos",
+      "voice": "industry insider",
+      "post_type": "lesson from failure",
+      "image_style": "before after comparison",
+      "cta_type": "resource",
+      "text": "Why are we burning thousands of GPU cycles just to remember a `tar` flag?\n\nPicture a senior infrastructure engineer on-call at 3 AM. Production is down. They need a complex `awk` command immediately, but waiting three seconds for an LLM to hallucinate syntax isn't an option. \n\nEnter TERMy, a Show HN project doing something",
+      "image_path": null,
+      "scores": {
+        "text_quality": 66.0978102189781,
+        "hook_strength": 35.0,
+        "clarity": 95.0,
+        "utility": 65.0,
+        "novelty": 84.98435870698644,
+        "audience_match": 20,
+        "cta_strength": 100.0,
+        "real_world_context_score": 80,
+        "example_score": 84,
+        "limitation_score": 69,
+        "challenge_score": 84,
+        "simple_language_score": 100.0,
+        "technical_accuracy": 100.0,
+        "practical_usefulness": 76.94999999999999,
+        "educational_value": 83.69399999999999,
+        "profile_visit_probability": 62.99655891553702,
+        "follow_probability": 71.59532325338895,
+        "save_probability": 79.99530761209593,
+        "share_probability": 67.49452554744525,
+        "comment_probability": 29.0,
+        "follower_score": 66.25097705943692,
+        "image_quality_score": 100.0,
+        "brightness": 1.0,
+        "contrast": 1.0,
+        "texture": 1.0,
+        "is_black": 0.0,
+        "is_blank": 0.0,
+        "reason": "text-only post",
+        "passed": 1.0,
+        "image_alignment_score": 100.0,
+        "clip": 100.0,
+        "final_score": 83.6614777476538,
+        "repetition_similarity": 15.015641293013557,
+        "publish_ready": 0.0
+      },
+      "final_score": 83.6614777476538,
+      "publish_result": {
+        "published": false,
+        "dry_run": false,
+        "reason": "Best candidate did not pass the publish gate"
+      }
     }
   ],
   "topics": [
-    "FPIs turn buyers for second straight month, invest Rs 30,919 cr in August",
     "Context-Aware Interleaved Batching for WhisperX",
     "Efficient SWE Agent Benchmarking via Trajectory-Aware Evaluation",
     "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
@@ -10185,7 +10237,8 @@
     "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
     "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
     "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
-    "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent"
+    "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+    "Show HN: TERMy – A fast terminal assistant that does not use LLMs"
   ],
   "signatures": [
     "67622d37a2e15b6aaf4d0aa13bcf1d70ebc962ad2b67a6a7d0fcdecf999bd0fb",
@@ -10377,27 +10430,28 @@
     "5b7d334ce4b1052c830e52bf2a0a096291bc39ae78cfe5fd30ae133b5251e86c",
     "70e457bd605cc0609fd65fc31d0a13150d2572806f202313e5c1ebc2de3e52c8",
     "d705b085f8000a229e3b10a5e11d89d6a3088f039f73bbe39cd9bc2f19cdc043",
-    "8eadfbd36c564f85f2d589e72a9ae43cba970b30817419d7e5dd151b713f5262"
+    "8eadfbd36c564f85f2d589e72a9ae43cba970b30817419d7e5dd151b713f5262",
+    "ec9f5a6f0953fc91afbd0120ab3e3bc387471a9b5c9a91fc23722752f415fb08"
   ],
   "cta_history": [
-    "discussion",
     "opinion",
     "resource",
     "discussion",
-    "profile_visit"
+    "profile_visit",
+    "resource"
   ],
   "voice_history": [
-    "ceo",
     "principal engineer",
     "startup founder",
     "cto",
-    "ceo"
+    "ceo",
+    "industry insider"
   ],
   "image_styles": [
-    "data visualization",
     "magazine style",
     "product visualization",
     "technical diagram",
-    "data visualization"
+    "data visualization",
+    "before after comparison"
   ]
 }
