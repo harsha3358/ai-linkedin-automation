@@ -10136,10 +10136,62 @@
         "dry_run": false,
         "reason": "Best candidate did not pass the publish gate"
       }
+    },
+    {
+      "created_at": "2026-12-11T15:33:53.339157+00:00",
+      "topic": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "audience": "recruiters",
+      "voice": "principal engineer",
+      "post_type": "one-chart explanation",
+      "image_style": "realistic future scene",
+      "cta_type": "follow",
+      "text": "By 2026, text-only web scraping agents will fail at 70% of complex visual investigations. Imagine investigating a counterfeit electronics ring across multiple global auction sites. Current multimodal AI models use a single photo to start a text search, losing visual context immediately. MI-MMSearch fixes this by introducing a multi-image, vision-centric benchmark for agentic search. Instead of dropping the image after one query, the agent dynamically loops through continuous web visual retrieval and reasoning across multiple images. It solves the problem of shallow multimodal reasoning in deep research systems. For example, an agent can cross-reference motherboard capacitor photos from three different e-commerce listings to trace a counterfeit batch. However, a major limitation is inference latency: evaluating continuous multi-image loops significantly increases API costs and processing time. Challenge: Write a Python script that feeds three sequential images to an MLLM API and forces the model to verify visual consistency before generating a...",
+      "image_path": null,
+      "scores": {
+        "text_quality": 73.83115044247788,
+        "hook_strength": 63.0,
+        "clarity": 91.0,
+        "utility": 75.0,
+        "novelty": 87.0796460176991,
+        "audience_match": 20,
+        "cta_strength": 100.0,
+        "real_world_context_score": 65,
+        "example_score": 52,
+        "limitation_score": 33,
+        "challenge_score": 68,
+        "simple_language_score": 94.39240506329114,
+        "technical_accuracy": 100.0,
+        "practical_usefulness": 60.2,
+        "educational_value": 65.33539240506329,
+        "profile_visit_probability": 70.8575221238938,
+        "follow_probability": 78.05181415929204,
+        "save_probability": 83.42389380530973,
+        "share_probability": 78.42787610619469,
+        "comment_probability": 50.8,
+        "follower_score": 74.65888495575221,
+        "image_quality_score": 100.0,
+        "brightness": 1.0,
+        "contrast": 1.0,
+        "texture": 1.0,
+        "is_black": 0.0,
+        "is_blank": 0.0,
+        "reason": "text-only post",
+        "passed": 1.0,
+        "image_alignment_score": 100.0,
+        "clip": 100.0,
+        "final_score": 78.86554184832531,
+        "repetition_similarity": 12.920353982300886,
+        "publish_ready": 0.0
+      },
+      "final_score": 78.86554184832531,
+      "publish_result": {
+        "published": false,
+        "dry_run": false,
+        "reason": "Best candidate did not pass the publish gate"
+      }
     }
   ],
   "topics": [
-    "Context-Aware Interleaved Batching for WhisperX",
     "Efficient SWE Agent Benchmarking via Trajectory-Aware Evaluation",
     "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
     "Clean Engineering, Unstable Measurement: A Preregistered Reliability Failure of Black-Box LLM Observers on Shared Endpoints",
@@ -10238,7 +10290,8 @@
     "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
     "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
     "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
-    "Show HN: TERMy – A fast terminal assistant that does not use LLMs"
+    "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
+    "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search"
   ],
   "signatures": [
     "67622d37a2e15b6aaf4d0aa13bcf1d70ebc962ad2b67a6a7d0fcdecf999bd0fb",
@@ -10431,27 +10484,28 @@
     "70e457bd605cc0609fd65fc31d0a13150d2572806f202313e5c1ebc2de3e52c8",
     "d705b085f8000a229e3b10a5e11d89d6a3088f039f73bbe39cd9bc2f19cdc043",
     "8eadfbd36c564f85f2d589e72a9ae43cba970b30817419d7e5dd151b713f5262",
-    "ec9f5a6f0953fc91afbd0120ab3e3bc387471a9b5c9a91fc23722752f415fb08"
+    "ec9f5a6f0953fc91afbd0120ab3e3bc387471a9b5c9a91fc23722752f415fb08",
+    "dbc9cb90c9e61b1eaf8c273b07a281f75cb3cc506855ce61795aee2c8b42b3a0"
   ],
   "cta_history": [
-    "opinion",
     "resource",
     "discussion",
     "profile_visit",
-    "resource"
+    "resource",
+    "follow"
   ],
   "voice_history": [
-    "principal engineer",
     "startup founder",
     "cto",
     "ceo",
-    "industry insider"
+    "industry insider",
+    "principal engineer"
   ],
   "image_styles": [
-    "magazine style",
     "product visualization",
     "technical diagram",
     "data visualization",
-    "before after comparison"
+    "before after comparison",
+    "realistic future scene"
   ]
 }
