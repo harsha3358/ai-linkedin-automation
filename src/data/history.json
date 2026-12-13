@@ -10242,10 +10242,62 @@
         "dry_run": false,
         "reason": "Best candidate did not pass the publish gate"
       }
+    },
+    {
+      "created_at": "2026-12-13T13:44:04.854458+00:00",
+      "topic": "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
+      "audience": "ctos",
+      "voice": "industry insider",
+      "post_type": "lesson from failure",
+      "image_style": "technical diagram",
+      "cta_type": "resource",
+      "text": "Why are CTOs ditching $200/month LLM wrappers for a $0 terminal tool that runs locally in 5 milliseconds? Picture this: your lead engineer types `tar` to compress a production log, forgets the exact flag sequence, and watches a $0.03 API call stall for three seconds just to return a six-character command. That friction is why \"Show HN: TERMy\" went viral. Instead of routing terminal queries through heavy Large Language Models, it uses deterministic parsing and fuzzy string matching. It maps natural language directly to local command-line documentation using vector embeddings stored entirely in RAM. This eliminates cloud latency and token costs. For example, typing `termy \"find large log files\"` instantly parses local man pages and outputs `find / -name \"*.log\" -size +100M`, running locally without network overhead. The core tradeoff? It lacks generative reasoning. If you invent a bizarre multi-step workflow that has never been documented in a man page...",
+      "image_path": null,
+      "scores": {
+        "text_quality": 67.54320754716981,
+        "hook_strength": 53.0,
+        "clarity": 92.5,
+        "utility": 45.0,
+        "novelty": 85.09433962264151,
+        "audience_match": 36,
+        "cta_strength": 100.0,
+        "real_world_context_score": 80,
+        "example_score": 52,
+        "limitation_score": 33,
+        "challenge_score": 84,
+        "simple_language_score": 97.5,
+        "technical_accuracy": 84,
+        "practical_usefulness": 61.150000000000006,
+        "educational_value": 69.188,
+        "profile_visit_probability": 65.90075471698114,
+        "follow_probability": 67.92420754716981,
+        "save_probability": 71.27830188679245,
+        "share_probability": 74.10801886792453,
+        "comment_probability": 51.199999999999996,
+        "follower_score": 67.34431415094339,
+        "image_quality_score": 100.0,
+        "brightness": 1.0,
+        "contrast": 1.0,
+        "texture": 1.0,
+        "is_black": 0.0,
+        "is_blank": 0.0,
+        "reason": "text-only post",
+        "passed": 1.0,
+        "image_alignment_score": 100.0,
+        "clip": 100.0,
+        "final_score": 77.81476377358491,
+        "repetition_similarity": 14.90566037735849,
+        "publish_ready": 0.0
+      },
+      "final_score": 77.81476377358491,
+      "publish_result": {
+        "published": false,
+        "dry_run": false,
+        "reason": "Best candidate did not pass the publish gate"
+      }
     }
   ],
   "topics": [
-    "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
     "Clean Engineering, Unstable Measurement: A Preregistered Reliability Failure of Black-Box LLM Observers on Shared Endpoints",
     "Clean Engineering, Unstable Measurement: A Preregistered Reliability Failure of Black-Box LLM Observers on Shared Endpoints",
     "Clean Engineering, Unstable Measurement: A Preregistered Reliability Failure of Black-Box LLM Observers on Shared Endpoints",
@@ -10344,7 +10396,8 @@
     "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
     "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
     "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
-    "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search"
+    "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+    "Show HN: TERMy – A fast terminal assistant that does not use LLMs"
   ],
   "signatures": [
     "67622d37a2e15b6aaf4d0aa13bcf1d70ebc962ad2b67a6a7d0fcdecf999bd0fb",
@@ -10539,27 +10592,28 @@
     "8eadfbd36c564f85f2d589e72a9ae43cba970b30817419d7e5dd151b713f5262",
     "ec9f5a6f0953fc91afbd0120ab3e3bc387471a9b5c9a91fc23722752f415fb08",
     "dbc9cb90c9e61b1eaf8c273b07a281f75cb3cc506855ce61795aee2c8b42b3a0",
-    "a036fc7984f0ce4e99ea65a16d7f05b8559bf070452485b9d02d030cf579384e"
+    "a036fc7984f0ce4e99ea65a16d7f05b8559bf070452485b9d02d030cf579384e",
+    "b09ae475b4a4758e39445b81507d6f4957af6dbf39dcaa1b1e64189451ef4b0f"
   ],
   "cta_history": [
-    "discussion",
     "profile_visit",
     "resource",
     "follow",
-    "profile_visit"
+    "profile_visit",
+    "resource"
   ],
   "voice_history": [
-    "cto",
     "ceo",
     "industry insider",
     "principal engineer",
-    "startup founder"
+    "startup founder",
+    "industry insider"
   ],
   "image_styles": [
-    "technical diagram",
     "data visualization",
     "before after comparison",
     "realistic future scene",
-    "data visualization"
+    "data visualization",
+    "technical diagram"
   ]
 }
