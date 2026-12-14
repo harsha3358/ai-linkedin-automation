@@ -10295,10 +10295,62 @@
         "dry_run": false,
         "reason": "Best candidate did not pass the publish gate"
       }
+    },
+    {
+      "created_at": "2026-12-14T14:42:28.189002+00:00",
+      "topic": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
+      "audience": "job seekers",
+      "voice": "research analyst",
+      "post_type": "trend breakdown",
+      "image_style": "infographic",
+      "cta_type": "discussion",
+      "text": "If you think Vision-Language Models can already replace hardware engineers by reading circuit diagrams, prepare to be surprised. Picture a junior engineer staring at a faded, vintage Printed Circuit Board, tasked with manually redrawing its schematic into CAD software pin-by-pin. It takes days. Researchers recently introduced SCHetch, a benchmark designed to test Vision-Language Models on this exact task across 2,171 real hardware samples. Reconstructing schematics requires three distinct AI capabilities: fine-grained visual parsing of cramped symbols, topological understanding of intersecting traces, and strict adherence to electrical syntax rules. Standard VLMs fail because they treat circuits like normal images instead of logical graphs. SCHetch solves this evaluation gap by scoring models not just on visual accuracy, but on whether the reconstructed netlist is electrically verifiable. For example, a tested model must correctly trace a decoupling capacitor directly to a microcontroller’s power pin without hallucinating a severed ground loop. However, a major...",
+      "image_path": null,
+      "scores": {
+        "text_quality": 46.42490421455938,
+        "hook_strength": 10.0,
+        "clarity": 95.0,
+        "utility": 40.0,
+        "novelty": 89.46360153256705,
+        "audience_match": 20,
+        "cta_strength": 30.0,
+        "real_world_context_score": 95,
+        "example_score": 68,
+        "limitation_score": 33,
+        "challenge_score": 68,
+        "simple_language_score": 86.58992805755396,
+        "technical_accuracy": 100.0,
+        "practical_usefulness": 63.900000000000006,
+        "educational_value": 73.51519424460432,
+        "profile_visit_probability": 46.081992337164756,
+        "follow_probability": 48.629616858237554,
+        "save_probability": 71.33908045977012,
+        "share_probability": 59.06226053639847,
+        "comment_probability": 19.0,
+        "follower_score": 51.13653831417625,
+        "image_quality_score": 100.0,
+        "brightness": 1.0,
+        "contrast": 1.0,
+        "texture": 1.0,
+        "is_black": 0.0,
+        "is_blank": 0.0,
+        "reason": "text-only post",
+        "passed": 1.0,
+        "image_alignment_score": 100.0,
+        "clip": 100.0,
+        "final_score": 74.64815126988067,
+        "repetition_similarity": 10.53639846743295,
+        "publish_ready": 0.0
+      },
+      "final_score": 74.64815126988067,
+      "publish_result": {
+        "published": false,
+        "dry_run": false,
+        "reason": "Best candidate did not pass the publish gate"
+      }
     }
   ],
   "topics": [
-    "Clean Engineering, Unstable Measurement: A Preregistered Reliability Failure of Black-Box LLM Observers on Shared Endpoints",
     "Clean Engineering, Unstable Measurement: A Preregistered Reliability Failure of Black-Box LLM Observers on Shared Endpoints",
     "Clean Engineering, Unstable Measurement: A Preregistered Reliability Failure of Black-Box LLM Observers on Shared Endpoints",
     "WearableQA: A Benchmark for Health Reasoning over Real-World Wearable Data",
@@ -10397,7 +10449,8 @@
     "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
     "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
     "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
-    "Show HN: TERMy – A fast terminal assistant that does not use LLMs"
+    "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
+    "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images"
   ],
   "signatures": [
     "67622d37a2e15b6aaf4d0aa13bcf1d70ebc962ad2b67a6a7d0fcdecf999bd0fb",
@@ -10593,27 +10646,28 @@
     "ec9f5a6f0953fc91afbd0120ab3e3bc387471a9b5c9a91fc23722752f415fb08",
     "dbc9cb90c9e61b1eaf8c273b07a281f75cb3cc506855ce61795aee2c8b42b3a0",
     "a036fc7984f0ce4e99ea65a16d7f05b8559bf070452485b9d02d030cf579384e",
-    "b09ae475b4a4758e39445b81507d6f4957af6dbf39dcaa1b1e64189451ef4b0f"
+    "b09ae475b4a4758e39445b81507d6f4957af6dbf39dcaa1b1e64189451ef4b0f",
+    "292ec109a3713a02fa68441ecbd650c9dacf39ce6f3f3be3d2d5890e23f69b1f"
   ],
   "cta_history": [
-    "profile_visit",
     "resource",
     "follow",
     "profile_visit",
-    "resource"
+    "resource",
+    "discussion"
   ],
   "voice_history": [
-    "ceo",
     "industry insider",
     "principal engineer",
     "startup founder",
-    "industry insider"
+    "industry insider",
+    "research analyst"
   ],
   "image_styles": [
-    "data visualization",
     "before after comparison",
     "realistic future scene",
     "data visualization",
-    "technical diagram"
+    "technical diagram",
+    "infographic"
   ]
 }
