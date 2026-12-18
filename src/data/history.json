@@ -10507,10 +10507,62 @@
         "dry_run": false,
         "reason": "Best candidate did not pass the publish gate"
       }
+    },
+    {
+      "created_at": "2026-12-18T05:44:51.771396+00:00",
+      "topic": "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
+      "audience": "ctos",
+      "voice": "principal engineer",
+      "post_type": "future prediction",
+      "image_style": "technical diagram",
+      "cta_type": "discussion",
+      "text": "By 2026, writing prompts will be trivial; proving your LLM outputs are actually correct in production will separate resilient engineering teams from the rest. Imagine your customer support bot hallucinates a refund policy during a Black Friday surge. Unit tests won't catch this. You need semantic evaluation to monitor output quality continuously. This is where open-source tools like UpTrain (YC W23) step in. It acts as an automated grading layer for your pipelines. It solves the \"black box\" verification problem by running checks for hallucinations, toxicity, and correctness against predefined criteria. For example, you can score every generated RAG response against source documents using its pre-built evaluation functions before it hits the client. A key trade-off is latency: running deep evaluation models on every user turn adds processing time and cost to your inference loop. Challenge: Install UpTrain locally and write a single test script to check if your latest...",
+      "image_path": null,
+      "scores": {
+        "text_quality": 61.806424636955434,
+        "hook_strength": 20.0,
+        "clarity": 91.5,
+        "utility": 55.0,
+        "novelty": 82.97446169253881,
+        "audience_match": 36,
+        "cta_strength": 100.0,
+        "real_world_context_score": 80,
+        "example_score": 68,
+        "limitation_score": 69,
+        "challenge_score": 68,
+        "simple_language_score": 84.42675159235668,
+        "technical_accuracy": 100.0,
+        "practical_usefulness": 68.55000000000001,
+        "educational_value": 76.61014012738853,
+        "profile_visit_probability": 60.63438157235854,
+        "follow_probability": 67.6303640460691,
+        "save_probability": 74.34233850776164,
+        "share_probability": 59.91606159238858,
+        "comment_probability": 26.4,
+        "follower_score": 61.943581547320974,
+        "image_quality_score": 100.0,
+        "brightness": 1.0,
+        "contrast": 1.0,
+        "texture": 1.0,
+        "is_black": 0.0,
+        "is_blank": 0.0,
+        "reason": "text-only post",
+        "passed": 1.0,
+        "image_alignment_score": 100.0,
+        "clip": 100.0,
+        "final_score": 79.54530531644602,
+        "repetition_similarity": 17.02553830746119,
+        "publish_ready": 0.0
+      },
+      "final_score": 79.54530531644602,
+      "publish_result": {
+        "published": false,
+        "dry_run": false,
+        "reason": "Best candidate did not pass the publish gate"
+      }
     }
   ],
   "topics": [
-    "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
     "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
     "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
     "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
@@ -10608,6 +10660,7 @@
     "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
     "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
     "OpenAI teases mysterious livestream announcement today: ‘Dive in’",
+    "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
     "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
     "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality"
   ],
@@ -10809,27 +10862,28 @@
     "292ec109a3713a02fa68441ecbd650c9dacf39ce6f3f3be3d2d5890e23f69b1f",
     "438dac3895640279b6bb1b46a54de86d50649049a12393238b7f9ea0fbaaba48",
     "8ef03f77c3c01842920426fbb887ccc36c03e4a799e54f795b7d7fa7c3e74c08",
-    "a760eb1bd855d0857ff671d0d888543cc0a19583351d06f6d60cf111360defe9"
+    "a760eb1bd855d0857ff671d0d888543cc0a19583351d06f6d60cf111360defe9",
+    "8d7e12dedeaf6b2f6d2083a5980a08e722e67861cdb0ba8b254e30107a5dbe9c"
   ],
   "cta_history": [
-    "resource",
     "discussion",
     "profile_visit",
     "opinion",
-    "resource"
+    "resource",
+    "discussion"
   ],
   "voice_history": [
-    "industry insider",
     "research analyst",
     "principal engineer",
     "startup founder",
-    "cto"
+    "cto",
+    "principal engineer"
   ],
   "image_styles": [
-    "technical diagram",
     "infographic",
     "before after comparison",
     "magazine style",
-    "product visualization"
+    "product visualization",
+    "technical diagram"
   ]
 }
