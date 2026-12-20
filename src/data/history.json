@@ -10613,10 +10613,62 @@
         "dry_run": false,
         "reason": "Best candidate did not pass the publish gate"
       }
+    },
+    {
+      "created_at": "2026-12-20T05:29:58.925194+00:00",
+      "topic": "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
+      "audience": "ctos",
+      "voice": "startup founder",
+      "post_type": "future prediction",
+      "image_style": "magazine style",
+      "cta_type": "opinion",
+      "text": "Five years from now, shipping an LLM app without continuous response evaluation will look like flying a plane blindfolded in a thunderstorm. Picture this: You launch a customer support chatbot. Users love it until it hallucinates a 90% discount on your enterprise tier, costing you thousands overnight. Traditional software tests catch syntax errors, not semantic drift. Enter UpTrain (YC W23). It is an open-source evaluation framework that acts as an automated QA engineer for your prompts, checking for hallucinations, toxicity, and tone consistency before outputs reach users. It solves the black-box problem by turning qualitative LLM outputs into quantitative metrics using pre-built scoring functions. For example, you can run `uptrain.evaluators.ResponseRelevance()` in your CI/CD pipeline to block answers that miss the user's intent. The catch? Automated evaluators rely on judge models (like GPT-4), which introduce API latency and extra inference costs to your deployment pipeline. Your challenge: Install UpTrain via `pip...",
+      "image_path": null,
+      "scores": {
+        "text_quality": 68.0746511627907,
+        "hook_strength": 45.0,
+        "clarity": 98.5,
+        "utility": 50.0,
+        "novelty": 86.6046511627907,
+        "audience_match": 36,
+        "cta_strength": 100.0,
+        "real_world_context_score": 80,
+        "example_score": 68,
+        "limitation_score": 33,
+        "challenge_score": 84,
+        "simple_language_score": 95.0,
+        "technical_accuracy": 60,
+        "practical_usefulness": 65.35000000000001,
+        "educational_value": 70.732,
+        "profile_visit_probability": 65.53302325581396,
+        "follow_probability": 69.31079069767442,
+        "save_probability": 75.53139534883721,
+        "share_probability": 72.93662790697674,
+        "comment_probability": 41.4,
+        "follower_score": 67.36326627906976,
+        "image_quality_score": 100.0,
+        "brightness": 1.0,
+        "contrast": 1.0,
+        "texture": 1.0,
+        "is_black": 0.0,
+        "is_blank": 0.0,
+        "reason": "text-only post",
+        "passed": 1.0,
+        "image_alignment_score": 100.0,
+        "clip": 100.0,
+        "final_score": 77.79191813953489,
+        "repetition_similarity": 13.395348837209303,
+        "publish_ready": 0.0
+      },
+      "final_score": 77.79191813953489,
+      "publish_result": {
+        "published": false,
+        "dry_run": false,
+        "reason": "Best candidate did not pass the publish gate"
+      }
     }
   ],
   "topics": [
-    "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
     "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
     "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
     "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
@@ -10715,7 +10767,8 @@
     "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
     "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
     "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
-    "Show HN: TERMy – A fast terminal assistant that does not use LLMs"
+    "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
+    "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality"
   ],
   "signatures": [
     "67622d37a2e15b6aaf4d0aa13bcf1d70ebc962ad2b67a6a7d0fcdecf999bd0fb",
@@ -10917,27 +10970,28 @@
     "8ef03f77c3c01842920426fbb887ccc36c03e4a799e54f795b7d7fa7c3e74c08",
     "a760eb1bd855d0857ff671d0d888543cc0a19583351d06f6d60cf111360defe9",
     "8d7e12dedeaf6b2f6d2083a5980a08e722e67861cdb0ba8b254e30107a5dbe9c",
-    "6b5958ac6917919acfb7b655b90e34ec831bbe9e8dd5164fd0a20e4a91b78f32"
+    "6b5958ac6917919acfb7b655b90e34ec831bbe9e8dd5164fd0a20e4a91b78f32",
+    "4b3dcbb8df4103add7e419ebadec28228e5c5bfba0c0ffe1ddbea45c71955c5f"
   ],
   "cta_history": [
-    "profile_visit",
     "opinion",
     "resource",
     "discussion",
-    "profile_visit"
+    "profile_visit",
+    "opinion"
   ],
   "voice_history": [
-    "principal engineer",
     "startup founder",
     "cto",
     "principal engineer",
-    "industry insider"
+    "industry insider",
+    "startup founder"
   ],
   "image_styles": [
-    "before after comparison",
     "magazine style",
     "product visualization",
     "technical diagram",
-    "before after comparison"
+    "before after comparison",
+    "magazine style"
   ]
 }
