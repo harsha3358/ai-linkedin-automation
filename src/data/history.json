@@ -10719,10 +10719,62 @@
         "dry_run": false,
         "reason": "Best candidate did not pass the publish gate"
       }
+    },
+    {
+      "created_at": "2026-12-22T06:57:25.383906+00:00",
+      "topic": "More Evidence to Build Than to Answer: The Sufficiency-Necessity Gap in Task Synthesis for Multimodal Search Agent Post-Training",
+      "audience": "developers",
+      "voice": "contrarian builder",
+      "post_type": "myth vs reality",
+      "image_style": "realistic future scene",
+      "cta_type": "discussion",
+      "text": "We are training multimodal search agents entirely backward, and our evaluation benchmarks are lying to us. Picture an investigator building a circumstantial case. They gather twenty pieces of evidence—receipts, photos, logs—to guarantee a watertight conclusion. In AI post-training, we use this exact method to synthesize agent tasks. We bundle massive webs of visual and textual data, then force agents through exhausting multi-step retrieval loops to find it all. This creates the \"Sufficiency-Necessity Gap.\" We assume evidence required to *synthesize* a complex query is also *necessary* to *solve* it. It rarely is. Agents often hack the shortcut, guessing the answer from a single peripheral clue while ignoring our expensive, multi-hop search paths. We solve this by decoupling task generation from verification. Instead of rewarding agents for traversing every node, we measure if the final answer relies causally on the retrieved evidence. For instance, if a synthetic query requires checking a chart...",
+      "image_path": null,
+      "scores": {
+        "text_quality": 67.79130971551261,
+        "hook_strength": 35.0,
+        "clarity": 92.5,
+        "utility": 65.0,
+        "novelty": 86.58078368223295,
+        "audience_match": 36,
+        "cta_strength": 100.0,
+        "real_world_context_score": 80,
+        "example_score": 84,
+        "limitation_score": 69,
+        "challenge_score": 84,
+        "simple_language_score": 100.0,
+        "technical_accuracy": 100.0,
+        "practical_usefulness": 76.94999999999999,
+        "educational_value": 83.44399999999999,
+        "profile_visit_probability": 66.22777241009125,
+        "follow_probability": 73.36865432098764,
+        "save_probability": 79.72423510466989,
+        "share_probability": 67.42827428878152,
+        "comment_probability": 35.4,
+        "follower_score": 68.16662756307032,
+        "image_quality_score": 100.0,
+        "brightness": 1.0,
+        "contrast": 1.0,
+        "texture": 1.0,
+        "is_black": 0.0,
+        "is_blank": 0.0,
+        "reason": "text-only post",
+        "passed": 1.0,
+        "image_alignment_score": 100.0,
+        "clip": 100.0,
+        "final_score": 83.98876981213097,
+        "repetition_similarity": 13.419216317767043,
+        "publish_ready": 0.0
+      },
+      "final_score": 83.98876981213097,
+      "publish_result": {
+        "published": false,
+        "dry_run": false,
+        "reason": "Best candidate did not pass the publish gate"
+      }
     }
   ],
   "topics": [
-    "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
     "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
     "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
     "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
@@ -10821,7 +10873,8 @@
     "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
     "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
     "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
-    "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality"
+    "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
+    "More Evidence to Build Than to Answer: The Sufficiency-Necessity Gap in Task Synthesis for Multimodal Search Agent Post-Training"
   ],
   "signatures": [
     "67622d37a2e15b6aaf4d0aa13bcf1d70ebc962ad2b67a6a7d0fcdecf999bd0fb",
@@ -11025,27 +11078,28 @@
     "8d7e12dedeaf6b2f6d2083a5980a08e722e67861cdb0ba8b254e30107a5dbe9c",
     "6b5958ac6917919acfb7b655b90e34ec831bbe9e8dd5164fd0a20e4a91b78f32",
     "4b3dcbb8df4103add7e419ebadec28228e5c5bfba0c0ffe1ddbea45c71955c5f",
-    "eee28c06a649e750f5a5b282405bf4e48f7d21ac30e1924e6da7efd473183758"
+    "eee28c06a649e750f5a5b282405bf4e48f7d21ac30e1924e6da7efd473183758",
+    "ca015dd7b581ab533a2205399772fd51dc9a797f8e989216faeaf111e67971d0"
   ],
   "cta_history": [
-    "resource",
     "discussion",
     "profile_visit",
     "opinion",
-    "resource"
+    "resource",
+    "discussion"
   ],
   "voice_history": [
-    "cto",
     "principal engineer",
     "industry insider",
     "startup founder",
-    "principal engineer"
+    "principal engineer",
+    "contrarian builder"
   ],
   "image_styles": [
-    "product visualization",
     "technical diagram",
     "before after comparison",
     "magazine style",
-    "product visualization"
+    "product visualization",
+    "realistic future scene"
   ]
 }
