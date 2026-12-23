@@ -10772,10 +10772,62 @@
         "dry_run": false,
         "reason": "Best candidate did not pass the publish gate"
       }
+    },
+    {
+      "created_at": "2026-12-23T06:24:47.209353+00:00",
+      "topic": "Alphabet shares rally: How Google's Gemini Helium AI model is changing the game",
+      "audience": "ctos",
+      "voice": "ai founder",
+      "post_type": "trend breakdown",
+      "image_style": "magazine style",
+      "cta_type": "opinion",
+      "text": "300%. That is the exact price drop for frontier-level intelligence that just triggered Alphabet’s latest stock surge. Your engineering team relies on models like Claude Opus to process complex legal PDFs. Each document analysis costs $11.99 in API fees. At scale, unit economics break down fast. Google just dropped Gemini Helium. It scores 55 on the Artificial Analysis Intelligence Index—tying Claude Opus 5.5—while charging only $3.80 per task. This breakthrough stems from architectural efficiency. Helium uses advanced mixture-of-experts (MoE) routing and hardware-software co-design on custom TPUs to drastically reduce active parameters per token without sacrificing reasoning depth. You swap your pipeline’s default provider to Gemini Helium. Your cloud bill for document processing instantly drops by nearly 70% while maintaining identical output accuracy. The tradeoff? Proprietary model lock-in. Migrating your prompt engineering and fine-tuned evaluation harnesses to Google’s ecosystem requires upfront refactoring. Run a benchmark today. Send 50 of your toughest...",
+      "image_path": null,
+      "scores": {
+        "text_quality": 70.09284671532846,
+        "hook_strength": 37.0,
+        "clarity": 95.0,
+        "utility": 65.0,
+        "novelty": 96.66319082377477,
+        "audience_match": 36,
+        "cta_strength": 100.0,
+        "real_world_context_score": 65,
+        "example_score": 36,
+        "limitation_score": 51,
+        "challenge_score": 52,
+        "simple_language_score": 99.6115107913669,
+        "technical_accuracy": 100.0,
+        "practical_usefulness": 54.5,
+        "educational_value": 63.86892086330935,
+        "profile_visit_probability": 68.84590198123044,
+        "follow_probability": 76.56329405630865,
+        "save_probability": 83.49895724713244,
+        "share_probability": 72.38211678832117,
+        "comment_probability": 36.6,
+        "follower_score": 71.39757267987487,
+        "image_quality_score": 100.0,
+        "brightness": 1.0,
+        "contrast": 1.0,
+        "texture": 1.0,
+        "is_black": 0.0,
+        "is_blank": 0.0,
+        "reason": "text-only post",
+        "passed": 1.0,
+        "image_alignment_score": 100.0,
+        "clip": 100.0,
+        "final_score": 77.15191892393905,
+        "repetition_similarity": 3.3368091762252345,
+        "publish_ready": 0.0
+      },
+      "final_score": 77.15191892393905,
+      "publish_result": {
+        "published": false,
+        "dry_run": false,
+        "reason": "Best candidate did not pass the publish gate"
+      }
     }
   ],
   "topics": [
-    "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
     "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
     "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
     "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
@@ -10874,7 +10926,8 @@
     "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
     "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
     "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
-    "More Evidence to Build Than to Answer: The Sufficiency-Necessity Gap in Task Synthesis for Multimodal Search Agent Post-Training"
+    "More Evidence to Build Than to Answer: The Sufficiency-Necessity Gap in Task Synthesis for Multimodal Search Agent Post-Training",
+    "Alphabet shares rally: How Google's Gemini Helium AI model is changing the game"
   ],
   "signatures": [
     "67622d37a2e15b6aaf4d0aa13bcf1d70ebc962ad2b67a6a7d0fcdecf999bd0fb",
@@ -11079,27 +11132,28 @@
     "6b5958ac6917919acfb7b655b90e34ec831bbe9e8dd5164fd0a20e4a91b78f32",
     "4b3dcbb8df4103add7e419ebadec28228e5c5bfba0c0ffe1ddbea45c71955c5f",
     "eee28c06a649e750f5a5b282405bf4e48f7d21ac30e1924e6da7efd473183758",
-    "ca015dd7b581ab533a2205399772fd51dc9a797f8e989216faeaf111e67971d0"
+    "ca015dd7b581ab533a2205399772fd51dc9a797f8e989216faeaf111e67971d0",
+    "ef5c57b864f4f795c01ad2a8ab6308f872427e6b1c5809b1e3998b87ffdc49cf"
   ],
   "cta_history": [
-    "discussion",
     "profile_visit",
     "opinion",
     "resource",
-    "discussion"
+    "discussion",
+    "opinion"
   ],
   "voice_history": [
-    "principal engineer",
     "industry insider",
     "startup founder",
     "principal engineer",
-    "contrarian builder"
+    "contrarian builder",
+    "ai founder"
   ],
   "image_styles": [
-    "technical diagram",
     "before after comparison",
     "magazine style",
     "product visualization",
-    "realistic future scene"
+    "realistic future scene",
+    "magazine style"
   ]
 }
