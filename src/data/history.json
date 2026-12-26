@@ -10931,10 +10931,62 @@
         "dry_run": false,
         "reason": "Best candidate did not pass the publish gate"
       }
+    },
+    {
+      "created_at": "2026-12-26T06:26:23.526834+00:00",
+      "topic": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "audience": "job seekers",
+      "voice": "principal engineer",
+      "post_type": "trend breakdown",
+      "image_style": "technical diagram",
+      "cta_type": "resource",
+      "text": "Why can modern",
+      "image_path": null,
+      "scores": {
+        "text_quality": 65.85719008264464,
+        "hook_strength": 38.0,
+        "clarity": 92.0,
+        "utility": 55.0,
+        "novelty": 96.69421487603306,
+        "audience_match": 20,
+        "cta_strength": 100.0,
+        "real_world_context_score": 50,
+        "example_score": 36,
+        "limitation_score": 69,
+        "challenge_score": 36,
+        "simple_language_score": 97.5,
+        "technical_accuracy": 100.0,
+        "practical_usefulness": 48.25,
+        "educational_value": 60.910000000000004,
+        "profile_visit_probability": 64.37272727272727,
+        "follow_probability": 72.05657024793389,
+        "save_probability": 78.60826446280991,
+        "share_probability": 72.04297520661157,
+        "comment_probability": 35.8,
+        "follower_score": 67.8182520661157,
+        "image_quality_score": 100.0,
+        "brightness": 1.0,
+        "contrast": 1.0,
+        "texture": 1.0,
+        "is_black": 0.0,
+        "is_blank": 0.0,
+        "reason": "text-only post",
+        "passed": 1.0,
+        "image_alignment_score": 100.0,
+        "clip": 100.0,
+        "final_score": 74.55482809917356,
+        "repetition_similarity": 3.3057851239669422,
+        "publish_ready": 0.0
+      },
+      "final_score": 74.55482809917356,
+      "publish_result": {
+        "published": false,
+        "dry_run": false,
+        "reason": "Best candidate did not pass the publish gate"
+      }
     }
   ],
   "topics": [
-    "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
     "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
     "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
     "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
@@ -11033,7 +11085,8 @@
     "More Evidence to Build Than to Answer: The Sufficiency-Necessity Gap in Task Synthesis for Multimodal Search Agent Post-Training",
     "Alphabet shares rally: How Google's Gemini Helium AI model is changing the game",
     "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
-    "Show HN: TERMy – A fast terminal assistant that does not use LLMs"
+    "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
+    "WorldShop: Training-Free Scene Editing for Interactive World Models"
   ],
   "signatures": [
     "67622d37a2e15b6aaf4d0aa13bcf1d70ebc962ad2b67a6a7d0fcdecf999bd0fb",
@@ -11241,27 +11294,28 @@
     "ca015dd7b581ab533a2205399772fd51dc9a797f8e989216faeaf111e67971d0",
     "ef5c57b864f4f795c01ad2a8ab6308f872427e6b1c5809b1e3998b87ffdc49cf",
     "dead298ca38ae3f9d695895041101a47731a849661c46aea8f738d9f78dad68d",
-    "f89b60f1b80adf70f58313c2ba5da66e7c5196a6f39d0c1cbfa59a85928e02ba"
+    "f89b60f1b80adf70f58313c2ba5da66e7c5196a6f39d0c1cbfa59a85928e02ba",
+    "1253bc7d21d13c8fec66f77d1ddfeb4dcb6a95418942474b8a2b6cd58d5202f3"
   ],
   "cta_history": [
-    "resource",
     "discussion",
     "opinion",
     "profile_visit",
-    "discussion"
+    "discussion",
+    "resource"
   ],
   "voice_history": [
-    "principal engineer",
     "contrarian builder",
     "ai founder",
     "cto",
-    "ceo"
+    "ceo",
+    "principal engineer"
   ],
   "image_styles": [
-    "product visualization",
     "realistic future scene",
     "magazine style",
     "data visualization",
-    "before after comparison"
+    "before after comparison",
+    "technical diagram"
   ]
 }
