@@ -11037,10 +11037,62 @@
         "dry_run": false,
         "reason": "Best candidate did not pass the publish gate"
       }
+    },
+    {
+      "created_at": "2026-12-28T07:11:34.827518+00:00",
+      "topic": "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
+      "audience": "ctos",
+      "voice": "industry insider",
+      "post_type": "lesson from failure",
+      "image_style": "before after comparison",
+      "cta_type": "discussion",
+      "text": "Your engineers are burning cloud credits waiting three seconds for an LLM to explain a `tar` flag. There is a faster way.\n\nLast week on Hacker News, a tool called TERMy dropped. It does something radical: zero AI. \n\nMost terminal assistants use massive Large Language Models. They stream tokens over APIs, costing money and introducing latency. \n\nTERMy solves this bloat by using deterministic parsing and local heuristics instead of neural networks. It maps intent directly to syntax without probabilistic guessing.\n\nFor example, typing `termy extract archive.tar.gz` instantly generates the exact decompression flags using pattern matching rather than statistical generation. \n\nThe limitation? It cannot reason through novel, multi-step system architecture problems the way a generative model can. It only knows what is programmed.\n\nOpen your terminal right now and time your favorite CLI helper. \n\nWhich part would you improve?",
+      "image_path": null,
+      "scores": {
+        "text_quality": 67.80747663551402,
+        "hook_strength": 35.0,
+        "clarity": 95.0,
+        "utility": 65.0,
+        "novelty": 97.19626168224299,
+        "audience_match": 20,
+        "cta_strength": 100.0,
+        "real_world_context_score": 80,
+        "example_score": 84,
+        "limitation_score": 69,
+        "challenge_score": 68,
+        "simple_language_score": 100.0,
+        "technical_accuracy": 100.0,
+        "practical_usefulness": 73.75,
+        "educational_value": 81.38999999999999,
+        "profile_visit_probability": 65.68317757009346,
+        "follow_probability": 75.24668224299066,
+        "save_probability": 83.6588785046729,
+        "share_probability": 71.76869158878505,
+        "comment_probability": 29.0,
+        "follower_score": 69.3918785046729,
+        "image_quality_score": 100.0,
+        "brightness": 1.0,
+        "contrast": 1.0,
+        "texture": 1.0,
+        "is_black": 0.0,
+        "is_blank": 0.0,
+        "reason": "text-only post",
+        "passed": 1.0,
+        "image_alignment_score": 100.0,
+        "clip": 100.0,
+        "final_score": 83.42971401869161,
+        "repetition_similarity": 2.803738317757009,
+        "publish_ready": 0.0
+      },
+      "final_score": 83.42971401869161,
+      "publish_result": {
+        "published": false,
+        "dry_run": false,
+        "reason": "Best candidate did not pass the publish gate"
+      }
     }
   ],
   "topics": [
-    "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
     "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
     "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
     "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
@@ -11139,7 +11191,8 @@
     "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
     "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
     "WorldShop: Training-Free Scene Editing for Interactive World Models",
-    "WorldShop: Training-Free Scene Editing for Interactive World Models"
+    "WorldShop: Training-Free Scene Editing for Interactive World Models",
+    "Show HN: TERMy – A fast terminal assistant that does not use LLMs"
   ],
   "signatures": [
     "67622d37a2e15b6aaf4d0aa13bcf1d70ebc962ad2b67a6a7d0fcdecf999bd0fb",
@@ -11349,27 +11402,28 @@
     "dead298ca38ae3f9d695895041101a47731a849661c46aea8f738d9f78dad68d",
     "f89b60f1b80adf70f58313c2ba5da66e7c5196a6f39d0c1cbfa59a85928e02ba",
     "1253bc7d21d13c8fec66f77d1ddfeb4dcb6a95418942474b8a2b6cd58d5202f3",
-    "749ab2c0d06c42ae3b841b79e79875f02b3a042e43c92378cd28bd444c04d284"
+    "749ab2c0d06c42ae3b841b79e79875f02b3a042e43c92378cd28bd444c04d284",
+    "a2ba228bb60193ce69e39f48c97d3a2d001e48482b251c3a6b600e9487b23cd8"
   ],
   "cta_history": [
-    "opinion",
     "profile_visit",
     "discussion",
     "resource",
-    "profile_visit"
+    "profile_visit",
+    "discussion"
   ],
   "voice_history": [
-    "ai founder",
     "cto",
     "ceo",
     "principal engineer",
-    "startup founder"
+    "startup founder",
+    "industry insider"
   ],
   "image_styles": [
-    "magazine style",
     "data visualization",
     "before after comparison",
     "technical diagram",
-    "data visualization"
+    "data visualization",
+    "before after comparison"
   ]
 }
