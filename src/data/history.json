@@ -11090,10 +11090,62 @@
         "dry_run": false,
         "reason": "Best candidate did not pass the publish gate"
       }
+    },
+    {
+      "created_at": "2026-12-29T07:33:17.703852+00:00",
+      "topic": "Internet of Artifacts: An Artifact-Centric Paradigm for Networked Autonomous AI Systems",
+      "audience": "job seekers",
+      "voice": "practical engineer",
+      "post_type": "practical tutorial",
+      "image_style": "realistic future scene",
+      "cta_type": "resource",
+      "text": "Stop trying to connect AI agents together—you are building the wrong architecture.\n\nImagine a supply chain where managers",
+      "image_path": null,
+      "scores": {
+        "text_quality": 63.57072463768116,
+        "hook_strength": 35.0,
+        "clarity": 94.0,
+        "utility": 45.0,
+        "novelty": 96.79089026915115,
+        "audience_match": 20,
+        "cta_strength": 100.0,
+        "real_world_context_score": 80,
+        "example_score": 36,
+        "limitation_score": 33,
+        "challenge_score": 52,
+        "simple_language_score": 95.0,
+        "technical_accuracy": 88,
+        "practical_usefulness": 51.550000000000004,
+        "educational_value": 61.906,
+        "profile_visit_probability": 61.99399585921326,
+        "follow_probability": 68.5054761904762,
+        "save_probability": 75.23726708074534,
+        "share_probability": 71.3768115942029,
+        "comment_probability": 29.0,
+        "follower_score": 64.70411697722568,
+        "image_quality_score": 100.0,
+        "brightness": 1.0,
+        "contrast": 1.0,
+        "texture": 1.0,
+        "is_black": 0.0,
+        "is_blank": 0.0,
+        "reason": "text-only post",
+        "passed": 1.0,
+        "image_alignment_score": 100.0,
+        "clip": 100.0,
+        "final_score": 74.17733556935819,
+        "repetition_similarity": 3.2091097308488616,
+        "publish_ready": 0.0
+      },
+      "final_score": 74.17733556935819,
+      "publish_result": {
+        "published": false,
+        "dry_run": false,
+        "reason": "Best candidate did not pass the publish gate"
+      }
     }
   ],
   "topics": [
-    "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
     "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
     "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
     "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
@@ -11192,7 +11244,8 @@
     "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
     "WorldShop: Training-Free Scene Editing for Interactive World Models",
     "WorldShop: Training-Free Scene Editing for Interactive World Models",
-    "Show HN: TERMy – A fast terminal assistant that does not use LLMs"
+    "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
+    "Internet of Artifacts: An Artifact-Centric Paradigm for Networked Autonomous AI Systems"
   ],
   "signatures": [
     "67622d37a2e15b6aaf4d0aa13bcf1d70ebc962ad2b67a6a7d0fcdecf999bd0fb",
@@ -11403,27 +11456,28 @@
     "f89b60f1b80adf70f58313c2ba5da66e7c5196a6f39d0c1cbfa59a85928e02ba",
     "1253bc7d21d13c8fec66f77d1ddfeb4dcb6a95418942474b8a2b6cd58d5202f3",
     "749ab2c0d06c42ae3b841b79e79875f02b3a042e43c92378cd28bd444c04d284",
-    "a2ba228bb60193ce69e39f48c97d3a2d001e48482b251c3a6b600e9487b23cd8"
+    "a2ba228bb60193ce69e39f48c97d3a2d001e48482b251c3a6b600e9487b23cd8",
+    "a8e8c6e252026a22a22e708bd7f1b642f2fff67ac98e8a29535720309245ba06"
   ],
   "cta_history": [
-    "profile_visit",
     "discussion",
     "resource",
     "profile_visit",
-    "discussion"
+    "discussion",
+    "resource"
   ],
   "voice_history": [
-    "cto",
     "ceo",
     "principal engineer",
     "startup founder",
-    "industry insider"
+    "industry insider",
+    "practical engineer"
   ],
   "image_styles": [
-    "data visualization",
     "before after comparison",
     "technical diagram",
     "data visualization",
-    "before after comparison"
+    "before after comparison",
+    "realistic future scene"
   ]
 }
