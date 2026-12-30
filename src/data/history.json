@@ -11143,10 +11143,62 @@
         "dry_run": false,
         "reason": "Best candidate did not pass the publish gate"
       }
+    },
+    {
+      "created_at": "2026-12-30T07:00:28.135441+00:00",
+      "topic": "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
+      "audience": "ctos",
+      "voice": "principal engineer",
+      "post_type": "future prediction",
+      "image_style": "magazine style",
+      "cta_type": "opinion",
+      "text": "Most people miss the real lesson in Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality. In practice, Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality shows up when a team wants better results without adding more compute or manual work. The technical point is that the system tries to adapt better without adding unnecessary complexity. That matters because a small technical improvement can make the whole system more usable. For example, a support team could use this approach to improve answers for a specific domain instead of retraining a full model. The tradeoff is that faster methods can add complexity at inference time or make the system harder to maintain. Challenge: audit one process today and find one place where you can simplify it without losing quality. Follow for clear AI/ML lessons without the fluff. Note: make the hook stronger...",
+      "image_path": null,
+      "scores": {
+        "text_quality": 70.4163190184049,
+        "hook_strength": 45.0,
+        "clarity": 94.0,
+        "utility": 75.0,
+        "novelty": 87.11656441717791,
+        "audience_match": 20,
+        "cta_strength": 100.0,
+        "real_world_context_score": 80,
+        "example_score": 84,
+        "limitation_score": 69,
+        "challenge_score": 84,
+        "simple_language_score": 100.0,
+        "technical_accuracy": 100.0,
+        "practical_usefulness": 78.94999999999999,
+        "educational_value": 83.83399999999999,
+        "profile_visit_probability": 67.26564417177914,
+        "follow_probability": 76.4428527607362,
+        "save_probability": 84.33496932515338,
+        "share_probability": 71.99079754601226,
+        "comment_probability": 35.0,
+        "follower_score": 70.91488036809817,
+        "image_quality_score": 100.0,
+        "brightness": 1.0,
+        "contrast": 1.0,
+        "texture": 1.0,
+        "is_black": 0.0,
+        "is_blank": 0.0,
+        "reason": "text-only post",
+        "passed": 1.0,
+        "image_alignment_score": 100.0,
+        "clip": 100.0,
+        "final_score": 85.0298510429448,
+        "repetition_similarity": 12.883435582822086,
+        "publish_ready": 0.0
+      },
+      "final_score": 85.0298510429448,
+      "publish_result": {
+        "published": false,
+        "dry_run": false,
+        "reason": "Best candidate did not pass the publish gate"
+      }
     }
   ],
   "topics": [
-    "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
     "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
     "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
     "Flash-dLLM: IO-Aware KV Caching and Parallel Decoding for Fast, Memory-Efficient Diffusion LLMs",
@@ -11245,7 +11297,8 @@
     "WorldShop: Training-Free Scene Editing for Interactive World Models",
     "WorldShop: Training-Free Scene Editing for Interactive World Models",
     "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
-    "Internet of Artifacts: An Artifact-Centric Paradigm for Networked Autonomous AI Systems"
+    "Internet of Artifacts: An Artifact-Centric Paradigm for Networked Autonomous AI Systems",
+    "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality"
   ],
   "signatures": [
     "67622d37a2e15b6aaf4d0aa13bcf1d70ebc962ad2b67a6a7d0fcdecf999bd0fb",
@@ -11457,27 +11510,28 @@
     "1253bc7d21d13c8fec66f77d1ddfeb4dcb6a95418942474b8a2b6cd58d5202f3",
     "749ab2c0d06c42ae3b841b79e79875f02b3a042e43c92378cd28bd444c04d284",
     "a2ba228bb60193ce69e39f48c97d3a2d001e48482b251c3a6b600e9487b23cd8",
-    "a8e8c6e252026a22a22e708bd7f1b642f2fff67ac98e8a29535720309245ba06"
+    "a8e8c6e252026a22a22e708bd7f1b642f2fff67ac98e8a29535720309245ba06",
+    "f8cd7c45d3e260029445539de4fec6eb2aaf5083a589ee1fef5f8284201d72ab"
   ],
   "cta_history": [
-    "discussion",
     "resource",
     "profile_visit",
     "discussion",
-    "resource"
+    "resource",
+    "opinion"
   ],
   "voice_history": [
-    "ceo",
     "principal engineer",
     "startup founder",
     "industry insider",
-    "practical engineer"
+    "practical engineer",
+    "principal engineer"
   ],
   "image_styles": [
-    "before after comparison",
     "technical diagram",
     "data visualization",
     "before after comparison",
-    "realistic future scene"
+    "realistic future scene",
+    "magazine style"
   ]
 }
