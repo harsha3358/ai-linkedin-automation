@@ -11302,10 +11302,62 @@
         "dry_run": false,
         "reason": "Best candidate did not pass the publish gate"
       }
+    },
+    {
+      "created_at": "2027-01-02T06:56:29.381550+00:00",
+      "topic": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "audience": "recruiters",
+      "voice": "industry insider",
+      "post_type": "contrarian insight",
+      "image_style": "realistic future scene",
+      "cta_type": "profile_visit",
+      "text": "By 2026, multi-agent LLM systems will quietly hallucinate standard protocol, not from bad prompts, but from invisible conversational residue. Imagine two customer service agents passing a support ticket back and forth. This happens through \"inter-agent context\"—the minimal background data left behind when one model hands off a task to another. Researchers recently tested this using a 7B instruction model paired with larger 8B to 32B scoring models. They found that even tiny, invisible traces of prior agent dialogue drastically alter downstream model behavior. This solves the \"black box handoff\" problem by exposing how hidden context skews AI decisions without human operators noticing. For instance, if Agent A adds a subtle, negative tone tag to a data payload, Agent B downstream completely shifts its persona to defensive mode. The tradeoff? Controlling this context requires heavy evaluation overhead, slowing down real-time agent pipelines. Challenge: Inspect your multi-agent system logs today. Look for...",
+      "image_path": null,
+      "scores": {
+        "text_quality": 66.75530755711776,
+        "hook_strength": 38.0,
+        "clarity": 92.5,
+        "utility": 55.0,
+        "novelty": 88.75219683655537,
+        "audience_match": 36,
+        "cta_strength": 100.0,
+        "real_world_context_score": 65,
+        "example_score": 52,
+        "limitation_score": 51,
+        "challenge_score": 52,
+        "simple_language_score": 96.53225806451613,
+        "technical_accuracy": 100.0,
+        "practical_usefulness": 55.699999999999996,
+        "educational_value": 66.07658064516129,
+        "profile_visit_probability": 65.50548330404217,
+        "follow_probability": 70.97790685413005,
+        "save_probability": 76.37565905096662,
+        "share_probability": 69.38826889279437,
+        "comment_probability": 42.2,
+        "follower_score": 67.57311502636203,
+        "image_quality_score": 100.0,
+        "brightness": 1.0,
+        "contrast": 1.0,
+        "texture": 1.0,
+        "is_black": 0.0,
+        "is_blank": 0.0,
+        "reason": "text-only post",
+        "passed": 1.0,
+        "image_alignment_score": 100.0,
+        "clip": 100.0,
+        "final_score": 76.8376261171268,
+        "repetition_similarity": 11.247803163444638,
+        "publish_ready": 0.0
+      },
+      "final_score": 76.8376261171268,
+      "publish_result": {
+        "published": false,
+        "dry_run": false,
+        "reason": "Best candidate did not pass the publish gate"
+      }
     }
   ],
   "topics": [
-    "Flash-dLLM: IO-Aware KV Caching and Parallel Decoding for Fast, Memory-Efficient Diffusion LLMs",
     "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
     "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
     "Show HN: TERMy – A fast terminal assistant that does not use LLMs",
@@ -11404,6 +11456,7 @@
     "Internet of Artifacts: An Artifact-Centric Paradigm for Networked Autonomous AI Systems",
     "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
     "Show HN: UpTrain (YC W23) – open-source tool to evaluate LLM response quality",
+    "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
     "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior"
   ],
   "signatures": [
@@ -11619,27 +11672,28 @@
     "a8e8c6e252026a22a22e708bd7f1b642f2fff67ac98e8a29535720309245ba06",
     "f8cd7c45d3e260029445539de4fec6eb2aaf5083a589ee1fef5f8284201d72ab",
     "a9abafb2325d9886d432adcba21cd2fb8d026ccbafa6f79080d4446bc060a5b1",
-    "74c67b7c034f5759e2ba4328a6fd77e19d74b191f6bcb08281042529a4f5419c"
+    "74c67b7c034f5759e2ba4328a6fd77e19d74b191f6bcb08281042529a4f5419c",
+    "d9125ff5a95f902127385d48d4b7fc81ab3653eabfaa007be3165c66aa5fd023"
   ],
   "cta_history": [
-    "discussion",
     "resource",
     "opinion",
     "discussion",
-    "follow"
+    "follow",
+    "profile_visit"
   ],
   "voice_history": [
-    "industry insider",
     "practical engineer",
     "principal engineer",
     "startup founder",
-    "practical engineer"
+    "practical engineer",
+    "industry insider"
   ],
   "image_styles": [
-    "before after comparison",
     "realistic future scene",
     "magazine style",
     "product visualization",
-    "infographic"
+    "infographic",
+    "realistic future scene"
   ]
 }
